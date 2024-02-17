@@ -10,4 +10,6 @@ It is an MIT-licensed public project. It is widely used by the software testing 
 Since it is an open-source project and is open to contribution, it requires good documentation and easy issue tracking. It's README file and wiki section provide good information in this manner. 
 
 ## Wiki Review
-Its wiki has 16 pages and how to use it and how to develop it is described in detail here. Especially to learn how to use it, wiki is very handy since it also has examples not just the instructions. 
+Its wiki has 16 pages and how to use it and how to develop it is described in detail here. Especially to learn how to use it, wiki is very handy since it also has examples not just instructions. 
+
+Wiki is well organized, and sections are determined in a way that easy to find the required information. Each information or instruction is supported with code snippets and examples. Home page provides a good insight about where to start and where to find which information. 
