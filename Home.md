@@ -9,5 +9,5 @@ I chose this repository since previously when I was learning it, I used its [wik
 It is an MIT-licensed public project. It is widely used by the software testing community. Issues can be created by everyone for the project.
 Since it is an open-source project and is open to contribution, it requires good documentation and easy issue tracking. It's README file and wiki section provide good information in this manner. 
 
-## Wiki Review
+## Wiki Review
 Its wiki has 16 pages and how to use it and how to develop it is described in detail here. Especially to learn how to use it, wiki is very handy since it also has examples not just the instructions. 
