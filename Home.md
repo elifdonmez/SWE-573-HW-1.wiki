@@ -18,7 +18,7 @@ Issues are tracked actively which is very good for a repository because it means
 Issues are well organized and categorized. Their planning status can be seen.  
 
 ### Pull Requests Review 
-The type of the pull request, completed tasks, review checklists and comments can be seen here also status of each pull request is available. 
+The type of the pull request, completed tasks, review checklists, and comments can be seen here also status of each pull request is available. 
 
 ### Actions Review
 CI/CT/CD workflows can be tracked here. 
@@ -28,7 +28,7 @@ Its wiki has 16 pages and how to use it and how to develop it is described in de
 
 Wiki is well organized, and sections are determined in a way that easy to find the required information. Each information or instruction is supported with code snippets and examples. The home page provides good insight into where to start and where to find information.
 
-Just using this wiki, one can download and start using mochajs in her/his project. It provides just enough information in other words its not over-detailed or too technical. 
+Just using this wiki, one can download and start using mochajs in her/his project. It provides just enough information in other words it is not over-detailed or too technical. 
 
 ### Insights Review
 Also in this section, it can be seen that the project is actively supported by its community. For example, in the last 3 days, 3 pull requests were created and 2 of them were merged. There are 2 active issues.
@@ -40,7 +40,7 @@ In the last week, 1 issue is closed.
 ![image](https://github.com/elifdonmez/SWE-573-HW-1/assets/16427033/8d34cc47-cfcc-484e-91f2-3654b05a6435)
 
 ### Repository Review
-Mochajs is developed with JavaScript. It has a config file (karma.conf.js) and package.json so the user does not have to think about how to download dependent libraries. 
+Mochajs is developed with JavaScript. It has a config file (karma.conf.js) and package.json so the user does not have to think about how to download dependent libraries and how to configure it for a project. 
 
 Under the Example folder, there are example config files. 
 
