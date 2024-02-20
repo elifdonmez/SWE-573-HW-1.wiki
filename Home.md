@@ -30,7 +30,7 @@ Wiki is well organized, and sections are determined in a way that easy to find t
 
 Just using this wiki, one can download and start using mochajs in her/his project. It provides just enough information in other words it is not over-detailed or too technical. 
 
-### Insights Review
+### Insights Review
 Also in this section, it can be seen that the project is actively supported by its community. For example, in the last 3 days, 3 pull requests were created and 2 of them were merged. There are 2 active issues.
 
 ![image](https://github.com/elifdonmez/SWE-573-HW-1/assets/16427033/36fc49b2-32e6-4271-b516-cc3b2bb59543)
